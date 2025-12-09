@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас | Автосалоны города Пскова</title>
+    <style>
+        body {
+            font-family: 'Roboto', Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+            main {
+        flex-grow: 1;
+        padding: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    footer {
+        background-color: #212121;
+        color: white;
+        padding: 1em;
+        text-align: center;
+    }
+
+    /* Шапка */
+    header {
+        background-color: #212121;
+        color: white;
+        padding: 1em;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.5em;
+        font-weight: bold;
+        color: #fff;
+        text-transform: uppercase;
+    }
+
+    nav ul {
+        list-style-type: none;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav li a {
+        color: white;
+        text-decoration: none;
+        padding: 10px;
+        transition: all 0.3s ease;
+    }
+
+    nav li a:hover {
+        background-color: #555;
+    }
+
+    /* Информация о компании */
+    .company-info {
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .company-info h2 {
+        font-size: 1.8rem;
+        color: #212121;
+        margin-bottom: 10px;
+    }
+
+    .company-info p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    /* Фото команды (пример, замените на свою картинку) */
+    .team-image {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-top: 20px;
+    }
+
+    /* Адаптивность */
+    @media screen and (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav li {
+            margin-bottom: 10px;
+        }
+
+        main {
+            padding: 10px;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Шапка -->
+<header>
+    <h1>Автосалоны города Пскова</h1>
+    <nav>
+        <ul>
+            <li><a href="Indexx.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог автомобилей</a></li>
+            <li><a href="services.html">Наши услуги</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Основное содержимое -->
+<main>
+    <section id="about-us">
+        <h2>О нас</h2>
+        <p>Добро пожаловать в наш автосалон!</p>
+
+        <!-- Информация о компании -->
+        <div class="company-info">
+            <h3>История нашей компании</h3>
+            <p>Наш автосалон успешно работает с 2010 года и завоевал доверие тысяч клиентов благодаря качественному обслуживанию и прозрачным условиям продажи автомобилей.</p>
+
+            <h3>Почему выбирают нас?</h3>
+            <ul style="list-style-position: inside; padding-left: 0;">
+                <li>Большой выбор автомобилей ведущих производителей</li>
+                <li>Профессиональные консультации опытных менеджеров</li>
+                <li>Гарантии качества и надежности приобретаемых транспортных средств</li>
+                <li>Удобные схемы оплаты и специальные программы кредитования</li>
+            </ul>
+
+            <!-- Изображение команды (рекомендуется добавить свое изображение) -->
+            <img class="team-image" src="comanda.jpg" alt="Команда сотрудников автосалона">
+        </div>
+    </section>
+</main>
+
+<!-- Подвал -->
+<footer>
+    © 2025 Автосалоны. Все права защищены.<br>
+    Разработано с любовью в Пскове.
+</footer>
+</body>
+</html>

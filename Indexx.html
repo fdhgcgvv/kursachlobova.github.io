@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосалоны | Главная страница</title>
+    <style>
+        body {
+            font-family: 'Roboto', Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex-grow: 1;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        footer {
+            background-color: #212121;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+
+        /* Шапка */
+        header {
+            background-color: #212121;
+            color: white;
+            padding: 1em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding-left: 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+
+        nav li a:hover {
+            background-color: #555;
+        }
+
+        /* Блоки наших услуг, о нас и контактов */
+        .block-section {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .block-section h2 {
+            font-size: 1.8rem;
+            color: #212121;
+            margin-bottom: 10px;
+        }
+
+        .block-section p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .block-section ul {
+            list-style-position: inside;
+            padding-left: 0;
+        }
+
+        .block-section address {
+            font-style: normal;
+        }
+
+        /* Основная секция каталогов */
+        .brand-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .brand-list > div {
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        @media screen and (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav li {
+                margin-bottom: 10px;
+            }
+
+            main {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Автосалоны города Пскова</h1>
+        <nav>
+            <ul>
+                <li><a href="Indexx.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог автомобилей</a></li>
+                <li><a href="services.html">Наши услуги</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <section id="catalog">
+            <h2>Каталог автомобилей</h2>
+            <div class="brand-list">
+                <div><a href="lada_catalog.html"><strong>LADA</strong></a></div>
+                <div><a href="omoda_catalog.html"><strong>OMODA</strong></a></div>
+                <div><a href="haval_catalog.html"><strong>HAVAL</strong></a></div>
+                <div><a href="chery_catalog.html"><strong>CHERY</strong></a></div>
+            </div>
+        </section>
+
+        <section class="block-section" id="services">
+            <h2>Наши услуги</h2>
+            <p>Предлагаем полный комплекс услуг для покупателей автомобилей:</p>
+            <ul>
+                <li>Продажа новых автомобилей</li>
+                <li>Продажа подержанных автомобилей</li>
+                <li>Обмен автомобилей с доплатой</li>
+                <li>Страхование и помощь в оформлении кредита</li>
+            </ul>
+        </section>
+
+        <section class="block-section" id="about">
+            <h2>О нас</h2>
+            <p>Наш автосалон является признанным лидером среди автодилеров региона. Мы обеспечиваем наилучшие условия покупки автомобилей и высокое качество сервиса.</p>
+        </section>
+
+        <section class="block-section" id="contacts">
+            <h2>Контакты</h2>
+            <address>
+                Телефон: +7 (495) 123-45-67<br>
+                Email: info@autosalon.ru
+            </address>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        © 2025 Автосалоны. Все права защищены.<br>
+        Разработано с любовью в Пскове.
+    </footer>
+
+</body>
+</html>

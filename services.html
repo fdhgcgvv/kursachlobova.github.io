@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши услуги | Автосалоны города Пскова</title>
+    <style>
+        body {
+            font-family: 'Roboto', Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex-grow: 1;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        footer {
+            background-color: #212121;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+
+        /* Шапка */
+        header {
+            background-color: #212121;
+            color: white;
+            padding: 1em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding-left: 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+
+        nav li a:hover {
+            background-color: #555;
+        }
+
+        /* Основные услуги */
+        .service-block {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .service-block h3 {
+            font-size: 1.5rem;
+            color: #212121;
+            margin-bottom: 10px;
+        }
+
+        .service-block p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        /* Адаптивность */
+        @media screen and (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav li {
+                margin-bottom: 10px;
+            }
+
+            main {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Автосалоны города Пскова</h1>
+        <nav>
+            <ul>
+                <li><a href="Indexx.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог автомобилей</a></li>
+                <li><a href="services.html">Наши услуги</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <section id="services">
+            <h2>Наши услуги</h2>
+            <p>Представляем вам список услуг, которые мы предоставляем нашим клиентам:</p>
+
+            <!-- Сервис №1: Продажа новых автомобилей -->
+            <div class="service-block">
+                <h3>Продажа новых автомобилей</h3>
+                <p>Купите новый автомобиль прямо здесь, выбрав одну из популярных моделей, представленных в нашем каталоге.</p>
+            </div>
+
+            <!-- Сервис №2: Покупка подержанных автомобилей -->
+            <div class="service-block">
+                <h3>Покупка подержанных автомобилей</h3>
+                <p>Широкий выбор проверенных автомобилей с пробегом позволит выбрать оптимальный вариант для любого бюджета.</p>
+            </div>
+
+            <!-- Сервис №3: Trade-In -->
+            <div class="service-block">
+                <h3>Trade-In (обмен автомобилей)</h3>
+                <p>Быстро обменяйте старый автомобиль на новую модель, получив справедливую оценку стоимости своего транспортного средства.</p>
+            </div>
+
+            <!-- Сервис №4: Страхование и кредиты -->
+            <div class="service-block">
+                <h3>Страхование и кредитование</h3>
+                <p>Поможем оформить страховку и подобрать выгодный автокредит на выгодных условиях вместе с ведущими банками.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        © 2025 Автосалоны. Все права защищены.<br>
+        Разработано с любовью в Пскове.
+    </footer>
+
+</body>
+</html>
